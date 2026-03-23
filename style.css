@@ -1,0 +1,51 @@
+/* Navigation bar styles */
+.navbar ul {
+    list-style-type: none;
+    background-color: rgb(119, 255, 119);
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+}
+.navbar a {
+    color: black;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+.navbar a:hover {
+    background-color: rgba(83, 235, 83, 0.645);
+}
+.navbar li {
+    float: left;
+}
+
+/* Body styles */
+body, html {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: white;
+}
+h1 {
+    color: black;
+}
+
+/* Image gallery styles */
+.gallery .img {
+    border-radius: 5px;
+    margin: 35px;
+    padding: 0px;
+    transition: transform 0.5s ease;
+    width: 400px;
+    height: 300px;
+}
+.gallery .img:hover {
+    transform: scale(1.05);
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+}
+section {
+    padding: 20px;
+    background-color: white;
+    margin-bottom: 20px;
+}
